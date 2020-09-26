@@ -6,3 +6,4 @@
 [20200926 진행사항](https://github.com/scl2589/rlottie.github.io/wiki/20200926-%EC%A7%84%ED%96%89%EC%82%AC%ED%95%AD) <br>
 
 ## 멘토링
+[20200915 멘토링](https://github.com/scl2589/rlottie.github.io/wiki/20200915-%EB%A9%98%ED%86%A0%EB%A7%81) <br>
